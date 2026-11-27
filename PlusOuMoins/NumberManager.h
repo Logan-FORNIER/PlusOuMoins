@@ -4,13 +4,12 @@
 class NumberManager
 {
 private:
-	int mysterNumber = 0;
-	int choice = 0;
+	int mysteryNumber = 0;
 	int min = 0;
 	int max = 100;
 
 public:
-	int GetMysteryNumber() const { return mysterNumber; };
+	int GetMysteryNumber() const { return mysteryNumber; };
 	int GetMin() const { return min; }
 	int GetMax() const { return max; }
 	int GenerateMysterNumber();

@@ -2,7 +2,7 @@
 
 int main() {
 	GameManager gm;
-
+	srand(time(NULL));
 	gm.Menu();
 
 	return 0;

@@ -1,18 +1,24 @@
 #include "NumberManager.h"
 
 int NumberManager::GenerateMysterNumber(){
-	mysterNumber = rand() % 100;
+	mysteryNumber = min + (rand() % (max - min + 1));
 
-	return mysterNumber;
+	return mysteryNumber;
 }
-
+	
 int NumberManager::AskNumber() {
-	std::cin >> choice;
-
-	if (choice < min || choice > max) {
+	int choice = 0;
+	while (true) {
 		std::cout << "Veuillez renseigner un nombre entre " << min << " et " << max << " : ";
-		std::cin >> choice;
+		if (std::cin >> choice) {
+			std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+			if (choice >= min && choice <= max) {
+				return choice;
+			}
+		}
+		else {
+			std::cin.clear();
+			std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+		}
 	}
-
-	return choice;
 }

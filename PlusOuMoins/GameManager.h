@@ -10,6 +10,7 @@ private:
 	NumberManager nm;
 
 	int round = 0;
+	static constexpr int maxRound = 10;
 	bool isRunning = false;
 
 public:
